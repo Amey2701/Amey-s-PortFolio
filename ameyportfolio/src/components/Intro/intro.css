@@ -1,0 +1,74 @@
+#intro {
+    height: calc(100vh - 4rem); /* Full viewport height minus 4rem for spacing or navbar */
+    width: 100vw; /* Full width of the viewport */
+    max-width: 75rem; /* Maximum width constraint for larger screens */
+    margin: 0 auto; /* Center align */
+    overflow: hidden; /* Prevent content overflow */
+    position: relative; /* Necessary for child absolute positioning */
+}
+
+.bg {
+    position: absolute;
+    top: -4rem; /* Offset background image to align with layout */
+    z-index: -1; /* Send the background behind other elements */
+    right: 0; /* Align background to the right */
+    object-fit: cover; /* Maintain aspect ratio and cover the element */
+    height: 100vh; /* Full viewport height */
+    width: 100vw; /* Full viewport width (added for completeness) */
+}
+
+.introContent {
+    height: 100vh; /* Full viewport height */
+    width: 100vw; /* Full viewport width */
+    padding: 2rem; /* Add padding for content spacing */
+    font-size: 3rem; /* Default font size for intro content */
+    font-weight: 700; /* Bold font weight for primary text */
+    display: flex; /* Flexbox for alignment */
+    flex-direction: column; /* Stack content vertically */
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    text-align: center; /* Align text for better readability */
+}
+
+.hello {
+    font-size: 1.75rem; /* Adjust for subheading size */
+    font-weight: 100; /* Light font weight */
+    margin-bottom: 1rem; /* Add spacing below */
+}
+
+.introName {
+    color: yellow; /* Highlighted name */
+    font-weight: 700; /* Ensure it stands out */
+}
+
+.introPara {
+    font-size: 1rem; /* Use `rem` for consistent sizing */
+    font-weight: 100; /* Light font weight for readability */
+    line-height: 1.5; /* Improve text spacing */
+    margin-top: 1rem; /* Add spacing above paragraph */
+}
+
+.btn {
+    background: white; /* Button background color */
+    margin: 1rem; /* Margin for spacing */
+    padding: 0.75rem 1.5rem; /* Padding inside button */
+    border-radius: 2rem; /* Rounded corners */
+    border: none; /* Remove default border */
+    font-size: 1rem; /* Button text size */
+    font-weight: 600; /* Make button text slightly bold */
+    cursor: pointer; /* Indicate interactivity */
+    transition: background 0.3s ease, transform 0.2s ease; /* Smooth interactions */
+}
+
+.btn:hover {
+    background: #f0f0f0; /* Slight gray background on hover */
+    transform: scale(1.05); /* Slightly enlarge the button */
+}
+
+.btnImg {
+    object-fit: cover; /* Ensure image fills its container */
+    margin: 0 0.25rem; /* Space around the image */
+    height: 1rem; /* Fixed height for small icons */
+    width: auto; /* Maintain aspect ratio */
+    vertical-align: middle; /* Align with text */
+}
